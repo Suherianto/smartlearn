@@ -1,0 +1,5 @@
+# Hanya index.php yang boleh diakses langsung
+<FilesMatch "\.(sql|md|sample\.php)$|^(lib|config)\.php$">
+  Require all denied
+</FilesMatch>
+Options -Indexes

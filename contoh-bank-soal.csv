@@ -1,0 +1,8 @@
+tipe,mapel,topik,kesulitan,pertanyaan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,pilihan_e,jawaban,poin,pembahasan
+mcq,Matematika,Aljabar,mudah,Nilai x dari 2x + 4 = 10 adalah?,2,3,4,5,,b,2,2x = 6 sehingga x = 3
+mcq,Matematika,Aljabar,sedang,Jika f(x) = 3x - 1 maka f(4) = ?,9,10,11,12,,c,2,3(4) - 1 = 11
+multi,Matematika,Bilangan,sedang,Manakah yang merupakan bilangan prima?,2,4,5,9,11,a|c|e,2,Bilangan prima hanya habis dibagi 1 dan dirinya sendiri
+tf,IPA,Tata Surya,mudah,Matahari adalah sebuah bintang,,,,,,benar,1,Matahari adalah bintang terdekat dari Bumi
+tf,IPA,Tata Surya,sedang,Bulan memancarkan cahayanya sendiri,,,,,,salah,1,Bulan memantulkan cahaya Matahari
+short,IPS,Geografi,mudah,Apa ibukota negara Indonesia?,,,,,,Jakarta|DKI Jakarta,1,
+short,Bahasa Indonesia,Kosakata,sulit,Sinonim kata 'cerdas' adalah ...,,,,,,pintar|pandai,1,

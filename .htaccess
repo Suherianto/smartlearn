@@ -1,0 +1,13 @@
+Options -Indexes
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]
+
+<Files "sw.js">
+  Header set Cache-Control "no-cache"
+</Files>
+<IfModule mod_php.c>
+  php_value upload_max_filesize 25M
+  php_value post_max_size 26M
+</IfModule>
